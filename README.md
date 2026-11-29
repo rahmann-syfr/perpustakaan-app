@@ -132,22 +132,22 @@ Aplikasi telah melalui pengujian fungsional, validasi form, autentikasi/otorisas
 ## Screenshot Aplikasi
 
 ### 1. Halaman Login
-![Halaman Login](screenshots/login.png)
+![Halaman Login](./screenshots/login.png)
 
 ### 2. Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](./screenshots/dashboard.png)
 
 ### 3. Pengelolaan Kategori
-![Halaman Kategori](screenshots/kategori.png)
+![Halaman Kategori](./screenshots/kategori.png)
 
 ### 4. Pengelolaan Buku
-![Halaman Buku](screenshots/buku.png)
+![Halaman Buku](./screenshots/buku.png)
 
 ### 5. Pengelolaan Anggota
-![Halaman Anggota](screenshots/anggota.png)
+![Halaman Anggota](./screenshots/anggota.png)
 
 ### 6. Transaksi Peminjaman & Pengembalian
-![Halaman Peminjaman](screenshots/peminjaman.png)
+![Halaman Peminjaman](./screenshots/peminjaman.png)
 
 ---
 
