@@ -68,8 +68,8 @@ Ikuti tahapan berikut untuk menjalankan aplikasi di lingkungan lokal:
 
 1. **Clone repository**
 
-       git clone https://github.com/annissazh/perpustakaan-app
-       cd perpus_app
+       git clone https://github.com/rahmann-syfr/perpustakaan-app
+       cd perpustakaan-app
 
 2. **Instal seluruh dependensi Composer**
 
@@ -111,43 +111,6 @@ Gunakan akun berikut untuk masuk ke dalam sistem sesuai dengan hak akses masing-
 | **Petugas** | `petugas@example.com` | `password` | Operasional Perpustakaan |
 
 *(Catatan: Kredensial di atas hanya digunakan untuk keperluan demonstrasi dan pengujian lokal).*
-
----
-
-## Ringkasan Skenario Pengujian (Test Case)
-
-Aplikasi telah melalui pengujian fungsional, validasi form, autentikasi/otorisasi, dan alur bisnis utama:
-
-| ID Test Case | Fitur | Skenario Pengujian | Hasil yang Diharapkan | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| `TC-AUTH-01` | Login | Memasukkan email dan password valid | Pengguna berhasil masuk ke dashboard | Pass |
-| `TC-AUTH-02` | Otorisasi | Petugas mengakses URL pengelolaan pengguna | Akses ditolak oleh server (403 Forbidden) | Pass |
-| `TC-VAL-01` | Validasi Form | Menyimpan form dengan input wajib kosong / stok negatif | Transaksi ditolak dan pesan validasi muncul | Pass |
-| `TC-BOR-01` | Peminjaman | Meminjam buku dengan jumlah <= stok tersedia | Transaksi tersimpan dan stok berkurang | Pass |
-| `TC-BOR-02` | Peminjaman | Meminjam buku melebihi stok tersedia | Transaksi ditolak dan stok tetap | Pass |
-| `TC-RET-01` | Pengembalian | Memproses pengembalian transaksi berstatus `borrowed` | Status menjadi `returned`, `return_date` terisi, stok bertambah | Pass |
-
----
-
-## Screenshot Aplikasi
-
-### 1. Halaman Login
-![Halaman Login](./screenshots/login.png)
-
-### 2. Dashboard
-![Dashboard](./screenshots/dashboard.png)
-
-### 3. Pengelolaan Kategori
-![Halaman Kategori](./screenshots/kategori.png)
-
-### 4. Pengelolaan Buku
-![Halaman Buku](./screenshots/buku.png)
-
-### 5. Pengelolaan Anggota
-![Halaman Anggota](./screenshots/anggota.png)
-
-### 6. Transaksi Peminjaman & Pengembalian
-![Halaman Peminjaman](./screenshots/peminjaman.png)
 
 ---
 
